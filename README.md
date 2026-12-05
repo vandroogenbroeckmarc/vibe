@@ -1,5 +1,4 @@
-# ViBe: A universal background subtraction algorithm for video sequences - Open source (C, C++, Python) and FREE to use versions!
-
+# ViBe: A universal background subtraction algorithm for video sequences - Open source (C, C++, Python)
 ### [2026] NEWS: ViBe is now available for free even in commercial applications!
 
 
